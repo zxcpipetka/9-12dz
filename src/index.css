@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  color: #111;
+}
+
+.app-shell {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 16px 32px rgba(0,0,0,0.08);
+}
+
+h1, h2 {
+  margin: 0 0 16px;
+}
+
+.contact-form,
+.filter {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.contact-form label,
+.filter {
+  display: grid;
+  gap: 6px;
+}
+
+.contact-form input,
+.filter input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  width: fit-content;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2f80ed;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.contact-item button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #eb5757;
+  color: #fff;
+  cursor: pointer;
+}
